@@ -1,7 +1,7 @@
 ## 👹 What's in the name?
 <p><b>Licensed ECT and self-taught Python engineer, currently working as an IT Operations Engineer. </b></p>
 🔨 Currently deploying IT Systems & Tinkering with Rust.
-<br>💀<i>"Excogita, accommoda et supera"</i><br>
+<br>💀<i>"Improvidus Apto Quod Victum"</i><br>
 
 ## Visitor Count
 ![](https://komarev.com/ghpvc/?username=Cherenko&color=green&style=for-the-badge)
