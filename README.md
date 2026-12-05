@@ -8,6 +8,7 @@
 
 ## 💻 Tools & Tech Stack:
 ![Python](https://img.shields.io/badge/python-002966?style=for-the-badge&logo=python&logoColor=ffcc00)
+![Rust](https://img.shields.io/badge/rust-%238600b3.svg?style=for-the-badge&logo=c&logoColor=E85E20)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 [![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](#)
 ![C](https://img.shields.io/badge/c-%238600b3.svg?style=for-the-badge&logo=c&logoColor=white)
